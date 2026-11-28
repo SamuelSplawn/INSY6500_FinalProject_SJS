@@ -89,7 +89,7 @@ Open http://localhost:8501 if the browser does not open automatically. Press Ctr
 
 ## Run the research notebook
 
-Open `Final_Project_Reviewed.ipynb` in [Google Colab](https://colab.research.google.com/) or Jupyter Notebook and run the cells in order. The notebook uses Pandas, NumPy, and Matplotlib and retrieves the archive through the API. If the request fails, it attempts to load `PS_2026.11.01_14.07.49.csv` from the working directory.
+Open `Final_Project.ipynb` in [Google Colab](https://colab.research.google.com/) or Jupyter Notebook and run the cells in order. The notebook uses Pandas, NumPy, and Matplotlib and retrieves the archive through the API. If the request fails, it attempts to load `exoplanet_snapshot.csv` from the working directory.
 
 ## Repository structure
 
@@ -98,10 +98,10 @@ Recommended final layout (include the snapshot if available):
 ```text
 NASA-Exoplanet-Research/
 ├── README.md
-├── Final_Project_Reviewed.ipynb
+├── Final_Project.ipynb
 ├── app.py
 ├── requirements.txt
-└── PS_2026.11.01_14.07.49.csv
+└── exoplanet_snapshot.csv
 ```
 
 The notebook contains the research analysis and interpretations; `app.py` contains the dashboard; `requirements.txt` lists its Python dependencies. The CSV is the notebook's local fallback dataset.
