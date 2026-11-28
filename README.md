@@ -14,7 +14,7 @@ The objective is to identify patterns in confirmed exoplanets and explore whethe
 - Table: Planetary Systems (`ps`)
 - API: [Table Access Protocol (TAP)](https://exoplanetarchive.ipac.caltech.edu/TAP/)
 - Saved notebook results: 40,428 raw parameter records, reduced to 6,473 default planet records (3,782 single-planet and 2,691 multiplanet records).
-- Selected features: 12 original columns, plus an engineered system type feature.
+- Selected features: 10 original columns, plus an engineered system type feature.
 
 | Field | Description |
 | --- | --- |
