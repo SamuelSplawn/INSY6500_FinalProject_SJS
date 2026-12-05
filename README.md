@@ -120,6 +120,9 @@ The notebook contains the research analysis and interpretations; `app.py` contai
 
 The dashboard can also be hosted using [Streamlit Community Cloud](https://share.streamlit.io/). Connect the GitHub repository, select its branch, and specify `app.py` as the entry point. Local execution is supported without online deployment.
 
+## Acknowledge 
+AI was used to assist in the creation of this project including but not limited to Google Colab,    Streamlit dashboard, and the Final Paper.
+
 ## References
 
 - [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) — source of planetary data.
